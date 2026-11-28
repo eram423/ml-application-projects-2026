@@ -1,0 +1,10 @@
+problem_number: P37
+university_roll_no: "24075570020"
+name: "Eram Alameen"
+paper_title: "Forecasting Monthly UPI Transaction Volume and Value with Linear, Polynomial, Ridge and Lasso Regression: Raw versus Log Targets and the Limits of Extrapolating Growth"
+article_type: "Short Communication"
+code_repository: "https://github.com/eram423/upi-forecasting"
+dataset_source: "NPCI UPI product statistics, https://www.npci.org.in/what-we-do/upi/product-statistics (accessed 2 November 2026)"
+dataset_licence: "No licence stated by NPCI (public aggregate statistics, attributed to NPCI; not redistributed in this repository)"
+target_venue: "Current Science (Research Communication) - to be confirmed"
+revision: 1
